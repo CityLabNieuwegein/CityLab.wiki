@@ -2,6 +2,6 @@
 ## Doel van het CityLab
 * Kennismaken met apparatuur en software om dingen mee te maken zoals
 * * 3D Printer
-* * Laser Snijder
+* * [Laser Snijder](url)
 * * Vinyl Snijder
 * * Transfer Pers
