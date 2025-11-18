@@ -1,2 +1,2 @@
 # Pagina 1
-Terug naar [[start|]]
+Terug naar [[start|Home]]
