@@ -15,7 +15,7 @@
 Images eerst opslaan in de Repository en dan relatief linken<br>
 
 ## of
-![TUX3 plaatje](./Images/tux.png)
+![TUX plaatje](./Images/tux.png)
 
 
 
