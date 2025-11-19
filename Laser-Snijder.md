@@ -12,8 +12,11 @@
 - Eerste item
 - Tweede item
 ## Images tonen.
-Images eerst opslaan in de Repository <br> en dan relatief linken
+Images eerst opslaan in de Repository en dan relatief linken<br>
 ![<img width="135" height="157" alt="tux" src="https://github.com/user-attachments/assets/3a7f028e-f1e4-4f57-a39b-9a30b2cc4b93" />]
 ## of
-![/assets/tux.png]
+![/assets/images/tux.png]
+
+
+
 ## Terug naar [[start|Home]]
