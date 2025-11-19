@@ -5,6 +5,12 @@
 *Italic*<br>
 ***Bold and Italic***<br>
 >Quoted Text
+## Geordende lijst
+1. Eerste item
+1. Tweede item
+## Ongeordende lijst
+- Eerste item
+- Tweede item
 ## Images tonen.
 Images eerst opslaan in de Repository <br> en dan relatief linken
 ## Terug naar [[start|Home]]
