@@ -1,4 +1,4 @@
-# Pagina 1 Versie 1.1
+# Pagina 1 Versie 2.0
 ## Bekijk A4 PDF: [hier](https://github.com/CityLabNieuwegein/CityLab/blob/main/WorkShops/Introductieworkshop%20lasersnijden/Laser%20Snijder%20A4.pdf)
 ## Diverse MarkDown Styling opties:
 **Bold**<br>
