@@ -21,5 +21,6 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 
 [![TUX plaatje](./Images/tux.png)](https://github.com/CityLabNieuwegein/CityLab/wiki)
 
+[![TUX plaatje](./Images/tux.png)]([Home])
 
 ## Terug naar [[start|Home]]
