@@ -17,6 +17,10 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 ## of
 ![TUX plaatje](./Images/tux.png)
 
+## Clickable Image, ga naar Home Page
+
+[![TUX plaatje](./Images/tux.png)](./Home.md)
+
 
 
 ## Terug naar [[start|Home]]
