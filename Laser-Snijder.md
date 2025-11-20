@@ -19,7 +19,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 
 ## Clickable Image, ga naar Home Page
 
-[![TUX plaatje](./Images/tux.png)]([[start|Home]])
+[![TUX plaatje](./Images/tux.png)](https://github.com/CityLabNieuwegein/CityLab/wiki)
 
 
 
