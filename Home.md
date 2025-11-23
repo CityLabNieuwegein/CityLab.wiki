@@ -3,5 +3,5 @@
 * Kennismaken met apparatuur en software om dingen mee te maken zoals
 * * [[3D Printen|3D Printen]]
 * * [[Laser Snijder|Laser Snijder]]
-* * Vinyl Snijder
+* * [[Vinyl Snijden|Vinyl Snijden]]
 * * Transfer Pers
