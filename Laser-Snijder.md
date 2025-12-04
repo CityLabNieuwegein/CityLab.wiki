@@ -40,7 +40,7 @@ config:
   layout: fixed
   look: neo
 ---
-flowchart LR
+flowchart TD
     A(["Welkom in het CityLab"]) --> B{"Welke machine?"}
     B --> C["Laser Snijder"] & D["Vinyl Snijder"] & E["3D Printer"]
     C --> C1["Inkscape"]
