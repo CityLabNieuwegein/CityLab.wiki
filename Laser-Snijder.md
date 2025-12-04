@@ -24,6 +24,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 [![TUX plaatje](./Images/tux.png)](./Home)
 
 ## Mermaid diagrams in Markdown
+''''mermaid
 stateDiagram-v2
     [*] --> select_date
     select_date --> select_time
