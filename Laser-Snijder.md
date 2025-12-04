@@ -44,7 +44,7 @@ flowchart LR
     A(["Welkom in het CityLab"]) --> B{"Welke machine?"}
     B --> C["Laser Snijder"] & D["Vinyl Snijder"] & E["3D Printer"]
     C --> C1["Inkscape"]
-    C1 --> C2["LightBurn"]
+    C1 ----> C2["LightBurn"]
     D --> D1["Inkscape"]
     D1 --> D2["CutCreator"]
     E --> E1["Tinkercad"]
