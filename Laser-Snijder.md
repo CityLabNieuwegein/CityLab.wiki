@@ -23,4 +23,13 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 
 [![TUX plaatje](./Images/tux.png)](./Home)
 
+## Mermaid diagrams in Markdown
+stateDiagram-v2
+    [*] --> select_date
+    select_date --> select_time
+    select_time --> current_status
+    current_status --> cancel: status_available
+    current_status --> [*]: status_over
+    cancel --> [*]
+
 ## Terug naar [[start|Home]]
