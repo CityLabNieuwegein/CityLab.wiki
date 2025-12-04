@@ -30,6 +30,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
       A-->C;
       B-->D;
       C-->D;
+      click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
 ```
 ```mermaid
 ---
