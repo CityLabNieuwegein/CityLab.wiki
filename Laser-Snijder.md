@@ -63,6 +63,8 @@ flowchart LR
     style E1 fill:#E1BEE7,color:#2962FF
     style E2 fill:#E1BEE7,color:#2962FF
 
+    click E "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen"
+
     
     
 ```
