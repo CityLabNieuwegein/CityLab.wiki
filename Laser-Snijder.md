@@ -26,12 +26,13 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 ## Mermaid diagrams in Markdown
 ``` mermaid
   graph TB;
-      A-->B;
+      A-->B@{ img: "https://mermaid.js.org/favicon.svg", label: "Ga naar 3D-Printen", pos: "t", h: 60, constraint: "on" }
       A-->C;
       B-->D;
       C-->D;
       click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
       click D "./Home"
+      click B "./3D-Printen"
 ```
 ``` mermaid
 ---
