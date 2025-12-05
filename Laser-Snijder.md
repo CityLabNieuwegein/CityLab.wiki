@@ -24,16 +24,16 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 [![TUX plaatje](./Images/tux.png)](./Home)
 
 ## Mermaid diagrams in Markdown
-```mermaid
-  graph TD;
+:::mermaid
+  graph TB;
       A-->B;
       A-->C;
       B-->D;
       C-->D;
       click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
       click D "./Home"
-```
-```mermaid
+:::
+:::mermaid
 ---
 config:
   theme: redux
@@ -67,6 +67,6 @@ flowchart LR
 
     
     
-```
+:::
 
 ## Terug naar [[start|Home]]
