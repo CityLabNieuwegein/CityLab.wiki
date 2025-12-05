@@ -31,8 +31,8 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
       B-->D;
       C-->D;
       click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
-      click D "./Home.md"
-      click B "./3D-Printen.md"
+      click D "../Home.md"
+      click B "../3D-Printen.md"
 ```
 ``` mermaid
 ---
