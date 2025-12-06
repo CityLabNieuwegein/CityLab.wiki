@@ -49,7 +49,7 @@ flowchart LR
     D --> D1["Inkscape"]
     D1 --> D2["CutCreator"]
     E --> E1["Tinkercad"]
-    E1 --> E2["Cura"]
+    E1 --> |microSD kaartje|E2["Cura"]
 
     
     style A stroke:#FFF9C4,fill:#FFFFFF,color:#00C853
