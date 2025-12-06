@@ -32,7 +32,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
       C-->D;
       click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
       click D "https://github.com/CityLabNieuwegein/CityLab/wiki/Vinyl-Snijden"
-      click B "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen" _blank
+      click B "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen" _parent
 ```
 ``` mermaid
 ---
