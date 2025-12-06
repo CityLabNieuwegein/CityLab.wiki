@@ -30,9 +30,9 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
       A-->C;
       B-->D;
       C-->D;
-      click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
-      click D "https://github.com/CityLabNieuwegein/CityLab/wiki/Vinyl-Snijden"
-      click B "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen"
+      click C "https://github.com/CityLabNieuwegein/CityLab/wiki" "Tooltip voor C"
+      click D "https://github.com/CityLabNieuwegein/CityLab/wiki/Vinyl-Snijden" "Tooltip voor D"
+      click B "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen" "Tooltip voor B"
 ```
 ``` mermaid
 ---
