@@ -1,4 +1,5 @@
 # Pagina 1 Versie 2.1
+## Section 1.1
 ## Bekijk A4 PDF: [hier](https://github.com/CityLabNieuwegein/CityLab/blob/main/WorkShops/Introductieworkshop%20lasersnijden/Laser%20Snijder%20A4.pdf)
 ## Diverse MarkDown Styling opties:
 **Bold**<br>
@@ -33,6 +34,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
       click C "https://github.com/CityLabNieuwegein/CityLab/wiki"
       click D "https://github.com/CityLabNieuwegein/CityLab/wiki/Vinyl-Snijden"
       click B "https://github.com/CityLabNieuwegein/CityLab/wiki/3D-Printen"
+```
 ``` mermaid
 ---
 config:
@@ -70,3 +72,37 @@ flowchart LR
 ```
 
 ## Terug naar [[start|Home]]
+
+# Pagina 2
+## Section 2.1
+```mermaid
+graph LR;
+    A-->B;
+    click A "./#section 3.1"
+```
+## Section 2.2
+## Section 2.3
+## Section 2.4
+
+## Terug naar [[start|Home]]
+
+# Pagina 3
+## Section 3.1
+```mermaid
+graph TB;
+    A-->B;
+    click A "./#section 2.1"
+```
+
+## Section 3.2
+## Section 3.3
+## Section 3.4
+
+## Terug naar [[start|Home]]
+
+# Pagina 4
+## Section 4.1
+## Section 4.2
+## Section 4.3
+## Section 4.4
+
