@@ -27,7 +27,6 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 ``` mermaid
   graph TB;
       A-->B
-      A["<a class='internal-link' href='./Home.md'>Klik A</a>"]
       A-->C;
       B-->D;
       C-->D;
