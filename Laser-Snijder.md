@@ -26,6 +26,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 
 ## Mermaid diagrams in Markdown
 ``` mermaid
+  info
   graph TB;
       A-->B
       A-->C;
