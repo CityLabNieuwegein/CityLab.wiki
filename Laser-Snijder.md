@@ -78,7 +78,7 @@ flowchart LR
 ```mermaid
 graph LR;
     A-->B;
-    click A "./#section 3.1"
+    click A "./##section 3.1"
 ```
 ## Section 2.2
 ## Section 2.3
@@ -91,7 +91,7 @@ graph LR;
 ```mermaid
 graph TB;
     A-->B;
-    click A "./#section 2.1"
+    click A "./##section 2.1"
 ```
 
 ## Section 3.2
