@@ -25,6 +25,7 @@ Images eerst opslaan in de Repository en dan relatief linken<br>
 [![TUX plaatje](./Images/tux.png)](./Home)
 
 ## Mermaid diagrams in Markdown
+Versie van Mermaid in GitHub:
 ```mermaid
 info
 ```
