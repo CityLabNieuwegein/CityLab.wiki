@@ -1,1 +1,1 @@
-![CityLabLogo](./Images/FooterLogo.png)
+![FooterLogo](./Images/FooterLogo.png)
