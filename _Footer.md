@@ -1,1 +1,1 @@
-![FooterLogo](./Images/FooterLogo.png)
+![FooterLogo](./Images/FooterLogo2.png)
