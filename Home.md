@@ -4,4 +4,4 @@
 * * [[3D Printen|3D Printen]]
 * * [[Laser Snijder|Laser Snijder]]
 * * [[Vinyl Snijden|Vinyl Snijden]]
-* * [[Transfer Pers|Transfer Pers]]
+* * [[Transfer Pers]]
